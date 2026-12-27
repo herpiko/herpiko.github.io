@@ -36,13 +36,13 @@ Pertama performa baterai, di Macbook ini bisa buat kerja seharian, terus besok m
 
 Meskipun saya sudah coba pilih yang terbaik untuk urusan baterai dari T14 gen1, gen2, kemudian gen3, AMD gen2 yang secara performa dan baterai itu paling imbang. Tapi tetep saja kalah jauh sama Macbook Air M4. Inginnya beli generasi Intel terbaru namun budget belum cukup.
 
-Yang kedua adalah trackpadnya. Sejauh pemantauan saya yang pendek ini, sampai sekarang belum ada yang bisa mengalahkan trackpadnya Apple. Dan kekuatan mereka itu ada di betapa kecilnya latensi dari gerakan jari kita sampai gerakan itu muncul di layar. Dan ini bukan dari macOS-nya, ini dari hardware dan firmware yang berhubungan dengan trackpadnya. Bukan sistem operasi. Kita bisa buktikan ini di Aurora Linux.
+Yang kedua adalah trackpadnya. Sejauh pemantauan saya yang pendek ini, sampai sekarang belum ada yang bisa mengalahkan trackpadnya Apple. Dan kekuatan mereka itu ada di betapa kecilnya latensi dari gerakan jari kita sampai gerakan itu muncul di layar. Dan ini bukan dari macOS-nya, ini dari hardware dan firmware yang berhubungan dengan trackpadnya. Kita bisa buktikan ini di Aurora Linux.
 
-Saya mencoba bertahan dengan ketidaknyamanan itu, tapi tetap saja dari waktu ke waktu, kepikiran terus. Kadang saya tidak sadar, sedang kerja, tiba-tiba malah mencari laptop di marketplace. Sampai nyari-nyari apakah ada yang jual laptop ARM yang murah, mungkin ada Thinkpad yang ARM, seperti X13s meskipun dukungan di Linux masih banyak yang kurang. Saya sampai cek ke laptop-laptop Thinkpad terbaru yang prosesornya udah lebih efisien, kayak Intel Panther Lake. Lihat-lihat laptop keren lain kayak Framework 13 Pro. Mahal-mahal semua haha.
+Saya mencoba bertahan dengan ketidaknyamanan itu, tapi tetap saja dari waktu ke waktu saya kepikiran terus. Kadang saya tidak sadar, sedang kerja, tiba-tiba malah mencari laptop di marketplace. Sampai nyari-nyari apakah ada yang jual laptop ARM yang murah, mungkin ada Thinkpad yang ARM, seperti X13s meskipun dukungan di Linux masih banyak yang kurang. Saya sampai cek ke laptop-laptop Thinkpad terbaru yang prosesornya udah lebih efisien, kayak Intel Panther Lake. Lihat-lihat laptop keren lain kayak Framework 13 Pro. Mahal-mahal semua haha.
 
 # Linux di Macbook
 
-Setelah Asahi rilis untuk Macbook M1, saya coba install waktu itu, dan ternyata performa baterainya masih jelek. Kalau Macbooknya saya tutup dalam kondisi baterai 100%, itu paginya udah berkurang 15-20%. Masih ada sesuatu yang tidak bener di sini. Waktu itu saya tidak sabar nunggu Asahi support M2 secara penuh, sampai support USB-C display misalnya, karena istri saya pakai M2. Jadi mungkin saya akan usul, kita tukeran laptop aja, yang penting saya bisa pakai Linux dulu.
+Setelah Asahi rilis untuk Macbook M1, saya coba install waktu itu, dan ternyata performa baterainya masih jelek. Kalau Macbooknya saya tutup dalam kondisi baterai 100%, itu paginya udah berkurang 15-20%. Masih ada sesuatu yang tidak bener di sini. Waktu itu saya tidak sabar nunggu Asahi support M2 secara penuh, sampai support USB-C display misalnya, karena istri saya pakai M2. Jadi mungkin saya akan usul bagaimana kalau kita tukeran laptop saja, yang penting saya bisa pakai Linux dulu haha.
 
 Akhirnya Aurora Linux, yang merupakan salah satu fork dari Asahi, rilis beta tanggal 22 Desember kemarin. Dan mereka mengklaim sudah support M4. Saya tidak kaget mereka pakai LLM sehingga bisa berprogress jauh lebih cepat.
 
@@ -52,9 +52,19 @@ Pertama, baterainya. Aurora Silicon jauh lebih hemat daya dari macOS itu sendiri
 
 Kita sering dengar, ini fakta ya, bahwa Linux di Macbook Intel selalu lebih boros dan lebih panas dari macOS. Tapi di sini kebalik. Linux-nya yang lebih efisien.
 
+![Pengaturan daya menampilkan baterai 97% dengan estimasi sisa 27 jam 2 menit](/images/2026-12-27-aurora-silicon-baterai-97.png)
+
+27 jam? Yang benar saja.
+
+Saya menyangsikan akurasi dari estimasi tersebut sampai saya melihat estimasinya saat baterai tinggal 5%, dan masih saya coba pakai terus selama setengah jam sampai 3%.
+
+![Panel atas menampilkan baterai 5% dengan estimasi sisa 1 jam 7 menit](/images/2026-12-27-aurora-silicon-baterai-5.png)
+
 Kedua. Ternyata ekosistem ARM di Linux udah sebagus itu dan bisa dipakai buat harian. Selama ini main Linux di ARM cuma di perangkat-perangkat rendah daya kayak Raspberry Pi, kemudian di server ARM. Di BlankOn ada 1 sponsor ( https://imtek.id/ ) yang ngasih pinjam server ARM gede banget, yang kami pakai buat kompilasi paket-paket ARM.
 
 Sekarang setelah saya cobain, Linux desktop di ARM udah mantap banget.
+
+![Desktop BlankOn Linux di Macbook Air M4 dengan beberapa aplikasi yang sedang berjalan](/images/2026-12-27-blankon-linux-desktop-arm.webp)
 
 Saya kurang paham kalau di urusan multimedia atau gaming, belum coba eksplor lebih jauh. Tapi di urusan pekerjaan saya, saya sudah bisa pakai ini buat kerja.
 
